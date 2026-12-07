@@ -1,0 +1,17 @@
+{
+	"name": "LocalFileSystem_LS",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			"host": "C:\\Meherfileproject\\Input",
+			"userId": "desktop-7tf3ju2\\meher hawaldar",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJmOTk0NzMxMy1lZDdjLTQ5ZTgtOGZkMC0zM2NmMjM3ZWM0MjIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "Mihir-SelfHosted",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

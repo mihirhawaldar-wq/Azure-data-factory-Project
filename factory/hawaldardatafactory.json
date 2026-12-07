@@ -1,0 +1,24 @@
+{
+	"name": "hawaldardatafactory",
+	"properties": {
+		"globalConfigurations": {
+			"mountedConfiguration": [
+				{
+					"workspaceId": "f785dc0f-7f71-441f-879a-f622e3ed7b09",
+					"artifactId": "d24a9a82-3e76-4c51-8f34-95cacc1a37a8"
+				}
+			]
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6ba4cb28-8a39-4210-842c-aaac32ad07d3",
+		"tenantId": "37a0b14f-0e5b-4ee2-9d99-e2bd3eb2f6da"
+	}
+}
